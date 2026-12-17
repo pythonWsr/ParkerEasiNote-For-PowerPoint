@@ -1,0 +1,54 @@
+# 默认由 Git 自动判断文本/二进制，并统一换行
+* text=auto
+
+# ---- 文本文件统一 LF ----
+*.js       text eol=lf
+*.mjs      text eol=lf
+*.cjs      text eol=lf
+*.jsx      text eol=lf
+*.ts       text eol=lf
+*.tsx      text eol=lf
+*.json     text eol=lf
+*.css      text eol=lf
+*.scss     text eol=lf
+*.less     text eol=lf
+*.html     text eol=lf
+*.htm      text eol=lf
+*.md       text eol=lf
+*.markdown text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.txt      text eol=lf
+*.sh       text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+# ---- Windows 脚本用 CRLF ----
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+*.ps1      text eol=crlf
+
+# ---- Electron / 二进制产物：不做换行转换、不做文本 diff ----
+*.exe      binary
+*.dll      binary
+*.so       binary
+*.dylib    binary
+*.pak      binary
+*.bin      binary
+*.dat      binary
+*.asar     binary
+*.ico      binary
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.gif      binary
+*.webp     binary
+*.woff     binary
+*.woff2    binary
+*.ttf      binary
+*.otf      binary
+
+# ---- 锁文件：减少无意义的 diff/合并冲突 ----
+package-lock.json  -diff
+yarn.lock          -diff
+pnpm-lock.yaml     -diff
